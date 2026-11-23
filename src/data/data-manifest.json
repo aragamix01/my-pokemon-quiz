@@ -5,15 +5,15 @@
       "upstream": {
         "repo": "PokeAPI/api-data",
         "branch": "master",
-        "sha": "5a7895bb644c17a594d488b05c27a70f3e372041"
+        "sha": "508fd7c3a7d54ac175e00afe420b11a5af983bd6"
       },
-      "generated_at": "2026-11-16T10:39:33.513Z",
+      "generated_at": "2026-11-23T11:47:57.978Z",
       "script_version": "1.0.0",
       "counts": {
         "pokemon": 1025,
         "generations": 9,
         "types": 19,
-        "moves": 937,
+        "moves": 938,
         "abilities": 374,
         "evolution_items": 49,
         "evolution_chains": 540,
@@ -38,9 +38,9 @@
       "upstream": {
         "repo": "PokeAPI/api-data",
         "branch": "master",
-        "sha": "5a7895bb644c17a594d488b05c27a70f3e372041"
+        "sha": "508fd7c3a7d54ac175e00afe420b11a5af983bd6"
       },
-      "generated_at": "2026-11-16T10:41:49.666Z",
+      "generated_at": "2026-11-23T11:50:16.555Z",
       "script_version": "1.0.0",
       "model": "Xenova/all-MiniLM-L6-v2",
       "dimension": 384,

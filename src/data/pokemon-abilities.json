@@ -3,7 +3,7 @@
     "version": "1.0",
     "source": "PokeAPI v2",
     "description": "Complete Pokemon abilities database with all details",
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-11-23",
     "totalAbilities": 374
   },
   "abilities": {
@@ -113,7 +113,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon's Speed rises one stage after each turn.",
       "shortEffect": "Raises Speed one stage after each turn.",
-      "flavorText": "The Pokémon's Speed stat is boosted every turn.",
+      "flavorText": "The Pokémon’s Speed stat is boosted every turn.",
       "pokemon": [
         {
           "name": "yanma",
@@ -639,7 +639,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon cannot be paralyzed.\n\nIf a Pokémon is paralyzed and acquires this ability, its paralysis is healed; this includes when regaining a lost ability upon leaving battle.",
       "shortEffect": "Prevents paralysis.",
-      "flavorText": "The Pokémon's limber body prevents it from being paralyzed.",
+      "flavorText": "The Pokémon’s limber body prevents it from being paralyzed.",
       "pokemon": [
         {
           "name": "persian",
@@ -723,7 +723,7 @@
       "generation": "generation-iii",
       "effect": "During a sandstorm, this Pokémon has 1.25× its evasion, and it does not take sandstorm damage regardless of type.\n\nThe evasion bonus does not count as a stat modifier.\n\nOverworld: If the lead Pokémon has this ability, the wild encounter rate is halved in a sandstorm.",
       "shortEffect": "Increases evasion to 1.25× during a sandstorm.  Protects against sandstorm damage.",
-      "flavorText": "Boosts the Pokémon's evasiveness in a sandstorm.",
+      "flavorText": "Boosts the Pokémon’s evasiveness in a sandstorm.",
       "pokemon": [
         {
           "name": "sandshrew",
@@ -1537,7 +1537,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon's moves have 1.3× their accuracy.\n\nThis ability has no effect on the one-hit KO moves (Fissure, Guillotine, Horn Drill, and Sheer Cold).\n\nOverworld: If the first Pokémon in the party has this ability, the chance of a wild Pokémon holding a particular item is raised from 50%, 5%, or 1% to 60%, 20%, or 5%, respectively.",
       "shortEffect": "Increases moves' accuracy to 1.3×.",
-      "flavorText": "The Pokémon's compound eyes boost its accuracy.",
+      "flavorText": "The Pokémon’s compound eyes boost its accuracy.",
       "pokemon": [
         {
           "name": "butterfree",
@@ -1621,7 +1621,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon cannot be asleep.\n\nThis causes Rest to fail altogether.  If a Pokémon is asleep and acquires this ability, it will immediately wake up; this includes when regaining a lost ability upon leaving battle.\n\nThis ability functions identically to Vital Spirit in battle.",
       "shortEffect": "Prevents sleep.",
-      "flavorText": "The Pokémon's insomnia prevents it from falling asleep.",
+      "flavorText": "The Pokémon’s insomnia prevents it from falling asleep.",
       "pokemon": [
         {
           "name": "drowzee",
@@ -1755,7 +1755,7 @@
       "generation": "generation-iii",
       "effect": "Whenever this Pokémon takes damage from a move, the Pokémon's type changes to match the move.\n\nIf the Pokémon has two types, both are overridden.  The Pokémon must directly take damage; for example, moves blocked by a Substitute will not trigger this ability, nor will moves that deal damage indirectly, such as Spikes.\n\nThis ability takes effect on only the last hit of a multiple-hit attack.\n\nIn Pokémon Colosseum and XD: Gale of Darkness, this ability does not take effect on Shadow-type moves.",
       "shortEffect": "Changes type to match when hit by a damaging move.",
-      "flavorText": "The Pokémon’s type becomes the type of the move\nused on it.",
+      "flavorText": "The Pokémon’s type becomes the type of the move used on it.",
       "pokemon": [
         {
           "name": "kecleon",
@@ -1779,7 +1779,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon cannot be poisoned.  This includes bad poison.\n\nIf a Pokémon is poisoned and acquires this ability, its poison is healed; this includes when regaining a lost ability upon leaving battle.",
       "shortEffect": "Prevents poison.",
-      "flavorText": "The Pokémon's immune system prevents it from being poisoned.",
+      "flavorText": "The Pokémon’s immune system prevents it from being poisoned.",
       "pokemon": [
         {
           "name": "snorlax",
@@ -2532,7 +2532,7 @@
       "generation": "generation-iii",
       "effect": "While this Pokémon is in battle, opposing Pokémon cannot flee or switch out.\n\nOther Pokémon with this ability are unaffected.  Pokémon with Run Away can still flee.  Pokémon can still switch out with the use of a move or item.",
       "shortEffect": "Prevents opponents from fleeing or switching out.",
-      "flavorText": "The Pokémon steps on the opposing Pokémon's shadows to prevent them from fleeing or switching out.",
+      "flavorText": "The Pokémon steps on the opposing Pokémon’s shadows to prevent them from fleeing or switching out.",
       "pokemon": [
         {
           "name": "wobbuffet",
@@ -2581,7 +2581,7 @@
       "generation": "generation-iii",
       "effect": "Whenever a move makes contact with this Pokémon, the move's user takes 1/8 of its maximum HP in damage.\n\nThis ability functions identically to Iron Barbs.",
       "shortEffect": "Damages attacking Pokémon for 1/8 their max HP on contact.",
-      "flavorText": "The Pokémon's rough skin damages attackers that make direct contact with it.",
+      "flavorText": "The Pokémon’s rough skin damages attackers that make direct contact with it.",
       "pokemon": [
         {
           "name": "carvanha",
@@ -2630,7 +2630,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon is immune to damaging moves that are not super effective against it.\n\nMoves that inflict fixed damage, such as Night Shade or Seismic Toss, are considered super effective if their types are.  Damage not directly dealt by moves, such as damage from weather, a status ailment, or Spikes, is not prevented.\n\nThis ability cannot be copied with Role Play or traded away with Skill Swap, but it can be copied with Trace, disabled with Gastro Acid, or changed with Worry Seed.  This Pokémon can still use Role Play itself to lose this ability, but not Skill Swap.\n\nIf this Pokémon has a Substitute, this ability will block moves as usual and any moves not blocked will react to the Substitute as usual.",
       "shortEffect": "Protects against damaging moves that are not super effective.",
-      "flavorText": "Its mysterious power only lets supereffective moves\nhit the Pokémon.",
+      "flavorText": "Its mysterious power only lets supereffective moves hit the Pokémon.",
       "pokemon": [
         {
           "name": "shedinja",
@@ -3079,7 +3079,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon cannot have its stats lowered by other Pokémon.\n\nThis ability does not prevent any stat losses other than stat modifiers, such as the Speed cut from paralysis.  This Pokémon can still be passed negative stat modifiers through Guard Swap, Heart Swap, or Power Swap.\n\nThis ability functions identically to White Smoke in battle.",
       "shortEffect": "Prevents stats from being lowered by other Pokémon.",
-      "flavorText": "Prevents other Pokémon's moves or Abilities from lowering the Pokémon's stats.",
+      "flavorText": "Prevents other Pokémon’s moves or Abilities from lowering the Pokémon’s stats.",
       "pokemon": [
         {
           "name": "tentacool",
@@ -3188,7 +3188,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon is cured of any major status ailment when it is switched out for another Pokémon.\n\nIf this ability is acquired during battle, the Pokémon is cured upon leaving battle before losing the temporary ability.",
       "shortEffect": "Cures any major status ailment upon switching out.",
-      "flavorText": "The Pokémon's status conditions are cured when it switches out.",
+      "flavorText": "The Pokémon’s status conditions are cured when it switches out.",
       "pokemon": [
         {
           "name": "chansey",
@@ -3598,7 +3598,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon's Speed is doubled during rain.\n\nThis bonus does not count as a stat modifier.",
       "shortEffect": "Doubles Speed during rain.",
-      "flavorText": "Boosts the Pokémon's Speed stat in rain.",
+      "flavorText": "Boosts the Pokémon’s Speed stat in rain.",
       "pokemon": [
         {
           "name": "psyduck",
@@ -3852,7 +3852,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon's Speed is doubled during strong sunlight.\n\nThis bonus does not count as a stat modifier.",
       "shortEffect": "Doubles Speed during strong sunlight.",
-      "flavorText": "Boosts the Pokémon's Speed stat in harsh sunlight.",
+      "flavorText": "Boosts the Pokémon’s Speed stat in harsh sunlight.",
       "pokemon": [
         {
           "name": "bulbasaur",
@@ -4115,7 +4115,7 @@
       "generation": "generation-iii",
       "effect": "When this Pokémon enters battle, it copies a random opponent's ability.\n\nThis ability cannot copy Flower Gift, Forecast, Illusion, Imposter, Multitype, Trace, or Zen Mode.",
       "shortEffect": "Copies an opponent's ability upon entering battle.",
-      "flavorText": "When it enters a battle, the Pokémon copies an opposing Pokémon's Ability.",
+      "flavorText": "When it enters a battle, the Pokémon copies an opposing Pokémon’s Ability.",
       "pokemon": [
         {
           "name": "porygon",
@@ -4178,7 +4178,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon's Attack is doubled while in battle.\n\nThis bonus does not count as a stat modifier.\n\nThis ability functions identically to Pure Power.",
       "shortEffect": "Doubles Attack in battle.",
-      "flavorText": "Doubles the Pokémon's Attack stat.",
+      "flavorText": "Doubles the Pokémon’s Attack stat.",
       "pokemon": [
         {
           "name": "marill",
@@ -4341,7 +4341,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon cannot flinch.",
       "shortEffect": "Prevents flinching.",
-      "flavorText": "The Pokémon's intense focus prevents it from flinching or being affected by Intimidate.",
+      "flavorText": "The Pokémon’s intense focus prevents it from flinching or being affected by Intimidate.",
       "pokemon": [
         {
           "name": "zubat",
@@ -4579,7 +4579,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon cannot be burned.\n\nIf a Pokémon is burned and acquires this ability, its burn is healed; this includes when regaining a lost ability upon leaving battle.",
       "shortEffect": "Prevents burns.",
-      "flavorText": "The Pokémon's water veil prevents it from being burned.",
+      "flavorText": "The Pokémon’s water veil prevents it from being burned.",
       "pokemon": [
         {
           "name": "goldeen",
@@ -5758,7 +5758,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon cannot have its accuracy lowered.\n\nThis ability does not prevent any accuracy losses other than stat modifiers, such as the accuracy cut from fog; nor does it prevent other Pokémon's evasion from making this Pokémon's moves less accurate.  This Pokémon can still be passed negative accuracy modifiers through Heart Swap.\n\nOverworld: If the first Pokémon in the party has this ability, any random encounter with a Pokémon five or more levels lower than it has a 50% chance of being skipped.",
       "shortEffect": "Prevents accuracy from being lowered.",
-      "flavorText": "The Pokémon's keen eyes prevent its accuracy from being lowered.",
+      "flavorText": "The Pokémon’s keen eyes prevent its accuracy from being lowered.",
       "pokemon": [
         {
           "name": "pidgey",
@@ -5992,7 +5992,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon's Attack cannot be lowered by other Pokémon.\n\nThis ability does not prevent any Attack losses other than stat modifiers, such as the Attack cut from a burn.  This Pokémon can still be passed negative Attack modifiers through Heart Swap or Power Swap.",
       "shortEffect": "Prevents Attack from being lowered by other Pokémon.",
-      "flavorText": "The Pokémon's prized, mighty pincers prevent other Pokémon from lowering its Attack stat.",
+      "flavorText": "The Pokémon’s prized, mighty pincers prevent other Pokémon from lowering its Attack stat.",
       "pokemon": [
         {
           "name": "krabby",
@@ -6273,7 +6273,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon's physical moves do 1.5× as much regular damage, but have 0.8× their usual accuracy.\n\nSpecial moves are unaffected.  Moves that do set damage, such as Seismic Toss, have their accuracy affected, but not their damage.\n\nOverworld: If the lead Pokémon has this ability, higher-levelled Pokémon have their encounter rate increased.",
       "shortEffect": "Strengthens physical moves to inflict 1.5× damage, but decreases their accuracy to 0.8×.",
-      "flavorText": "Boosts the Pokémon's Attack stat but lowers its accuracy.",
+      "flavorText": "Boosts the Pokémon’s Attack stat but lowers its accuracy.",
       "pokemon": [
         {
           "name": "rattata",
@@ -6664,7 +6664,7 @@
       "generation": "generation-iii",
       "effect": "During rain, strong sunlight, or hail, this Pokémon's type changes to Water, Fire, or Ice, respectively, and its form changes to match.\n\nThis ability has no effect for any Pokémon other than Castform.\n\nIf the weather ends or becomes anything that does not trigger this ability, or a Pokémon with Air Lock or Cloud Nine enters battle, this Pokémon's type and form revert to their default.  If this ability is lost or disabled, this Pokémon cannot change its current type and form until it regains its ability.",
       "shortEffect": "Changes Castform's type and form to match the weather.",
-      "flavorText": "The Pokémon transforms with the weather to change\nits type to Water, Fire, or Ice.",
+      "flavorText": "The Pokémon transforms with the weather to change its type to Water, Fire, or Ice.",
       "pokemon": [
         {
           "name": "castform",
@@ -6698,7 +6698,7 @@
       "generation": "generation-iii",
       "effect": "This Pokémon's hold item cannot be removed by other Pokémon.\n\nDamaging moves that would remove this Pokémon's item can still inflict damage against this Pokémon, e.g. Knock Off or Pluck.  This Pokémon can still use moves that involve the loss of its own item, e.g. Fling or Trick.\n\nOverworld: If the lead Pokémon has this ability, the encounter rate while fishing is increased.",
       "shortEffect": "Prevents a held item from being removed by other Pokémon.",
-      "flavorText": "The Pokémon's held items cling to its sticky body and cannot be removed by other Pokémon.",
+      "flavorText": "The Pokémon’s held items cling to its sticky body and cannot be removed by other Pokémon.",
       "pokemon": [
         {
           "name": "grimer",
@@ -6895,7 +6895,7 @@
       "generation": "generation-iii",
       "effect": "Whenever this Pokémon is asleep, burned, paralyzed, or poisoned, it has 1.5× its Attack.  This Pokémon is not affected by the usual Attack cut from a burn.\n\nThis bonus does not count as a stat modifier.",
       "shortEffect": "Increases Attack to 1.5× with a major status ailment.",
-      "flavorText": "It's so gutsy that having a status condition boosts the Pokémon's Attack stat.",
+      "flavorText": "It’s so gutsy that having a status condition boosts the Pokémon’s Attack stat.",
       "pokemon": [
         {
           "name": "rattata",
@@ -7044,7 +7044,7 @@
       "generation": "generation-iii",
       "effect": "Whenever this Pokémon has a major status ailment, it has 1.5× its Defense.\n\nThis bonus does not count as a stat modifier.",
       "shortEffect": "Increases Defense to 1.5× with a major status ailment.",
-      "flavorText": "The Pokémon's marvelous scales boost its Defense stat if it has a status condition.",
+      "flavorText": "The Pokémon’s marvelous scales boost its Defense stat if it has a status condition.",
       "pokemon": [
         {
           "name": "dratini",
@@ -7073,7 +7073,7 @@
       "generation": "generation-iii",
       "effect": "Whenever a Pokémon would heal after hitting this Pokémon with a leeching move like Absorb, it instead loses as many HP as it would usually gain.\n\nDream Eater is unaffected.",
       "shortEffect": "Damages opponents using leeching moves for as much as they would heal.",
-      "flavorText": "The strong stench of the Pokémon's oozed liquid damages attackers that use HP-draining moves.",
+      "flavorText": "The strong stench of the Pokémon’s oozed liquid damages attackers that use HP-draining moves.",
       "pokemon": [
         {
           "name": "tentacool",
@@ -7107,7 +7107,7 @@
       "generation": "generation-iii",
       "effect": "When this Pokémon has 1/3 or less of its HP remaining, its Grass-type moves inflict 1.5× as much regular damage.",
       "shortEffect": "Strengthens Grass moves to inflict 1.5× damage at 1/3 max HP or less.",
-      "flavorText": "Powers up Grass-type moves when the Pokémon's HP is low.",
+      "flavorText": "Powers up Grass-type moves when the Pokémon’s HP is low.",
       "pokemon": [
         {
           "name": "bulbasaur",
@@ -7281,7 +7281,7 @@
       "generation": "generation-iii",
       "effect": "When this Pokémon has 1/3 or less of its HP remaining, its Fire-type moves inflict 1.5× as much regular damage.",
       "shortEffect": "Strengthens Fire moves to inflict 1.5× damage at 1/3 max HP or less.",
-      "flavorText": "Powers up Fire-type moves when the Pokémon's HP is low.",
+      "flavorText": "Powers up Fire-type moves when the Pokémon’s HP is low.",
       "pokemon": [
         {
           "name": "charmander",
@@ -7455,7 +7455,7 @@
       "generation": "generation-iii",
       "effect": "When this Pokémon has 1/3 or less of its HP remaining, its Water-type moves inflict 1.5× as much regular damage.",
       "shortEffect": "Strengthens Water moves to inflict 1.5× damage at 1/3 max HP or less.",
-      "flavorText": "Powers up Water-type moves when the Pokémon's HP is low.",
+      "flavorText": "Powers up Water-type moves when the Pokémon’s HP is low.",
       "pokemon": [
         {
           "name": "squirtle",
@@ -7629,7 +7629,7 @@
       "generation": "generation-iii",
       "effect": "When this Pokémon has 1/3 or less of its HP remaining, its Bug-type moves inflict 1.5× as much regular damage.\n\nOverworld: If the lead Pokémon has this ability, the wild encounter rate is increased.",
       "shortEffect": "Strengthens Bug moves to inflict 1.5× damage at 1/3 max HP or less.",
-      "flavorText": "Powers up Bug-type moves when the Pokémon's HP is low.",
+      "flavorText": "Powers up Bug-type moves when the Pokémon’s HP is low.",
       "pokemon": [
         {
           "name": "beedrill",
@@ -8384,7 +8384,7 @@
       "generation": "generation-iv",
       "effect": "When this Pokémon is confused, it has twice its evasion.",
       "shortEffect": "Doubles evasion when confused.",
-      "flavorText": "Boosts the Pokémon's evasiveness if it is confused.",
+      "flavorText": "Boosts the Pokémon’s evasiveness if it is confused.",
       "pokemon": [
         {
           "name": "pidgey",
@@ -8477,7 +8477,7 @@
       "generation": "generation-iv",
       "effect": "This Pokémon inflicts 1.25× as much regular damage against Pokémon of the same gender and 0.75× as much regular damage against Pokémon of the opposite gender.\n\nIf either Pokémon is genderless, damage is unaffected.",
       "shortEffect": "Increases damage inflicted to 1.25× against Pokémon of the same gender, but decreases damage to 0.75× against the opposite gender.",
-      "flavorText": "The Pokémon's competitive spirit makes it deal more damage to Pokémon of the same gender, but less damage to Pokémon of the opposite gender.",
+      "flavorText": "The Pokémon’s competitive spirit makes it deal more damage to Pokémon of the same gender, but less damage to Pokémon of the opposite gender.",
       "pokemon": [
         {
           "name": "nidoran-f",
@@ -8581,7 +8581,7 @@
       "generation": "generation-iv",
       "effect": "Whenever this Pokémon flinches, its Speed rises one stage.",
       "shortEffect": "Raises Speed one stage upon flinching.",
-      "flavorText": "The Pokémon's determination boosts its Speed stat every time it flinches.",
+      "flavorText": "The Pokémon’s determination boosts its Speed stat every time it flinches.",
       "pokemon": [
         {
           "name": "machop",
@@ -8675,7 +8675,7 @@
       "generation": "generation-iv",
       "effect": "During hail, this Pokémon has 1.25× its evasion, and it does not take hail damage regardless of type.\n\nThe evasion bonus does not count as a stat modifier.\n\nOverworld: If the lead Pokémon has this ability, the wild encounter rate is halved in snow.",
       "shortEffect": "Increases evasion to 1.25× during hail.  Protects against hail damage.",
-      "flavorText": "Boosts the Pokémon's evasiveness in snow.",
+      "flavorText": "Boosts the Pokémon’s evasiveness in snow.",
       "pokemon": [
         {
           "name": "articuno",
@@ -9047,7 +9047,7 @@
       "generation": "generation-iv",
       "effect": "When this Pokémon uses or loses its held item, its Speed is doubled.  If it gains another item or leaves battle, this bonus is lost.\n\nThis includes when the Pokémon drops its item because of Knock Off.  This bonus does not count as a stat modifier.  There is no notification when this ability takes effect.",
       "shortEffect": "Doubles Speed upon using or losing a held item.",
-      "flavorText": "Boosts the Speed stat if the Pokémon's held item is used or lost.",
+      "flavorText": "Boosts the Speed stat if the Pokémon’s held item is used or lost.",
       "pokemon": [
         {
           "name": "hitmonlee",
@@ -9146,7 +9146,7 @@
       "generation": "generation-iv",
       "effect": "This Pokémon takes half as much damage from Fire-type moves and burns.",
       "shortEffect": "Halves damage from Fire moves and burns.",
-      "flavorText": "The Pokémon's heatproof body halves the damage taken from Fire-type moves.",
+      "flavorText": "The Pokémon’s heatproof body halves the damage taken from Fire-type moves.",
       "pokemon": [
         {
           "name": "bronzor",
@@ -9185,7 +9185,7 @@
       "generation": "generation-iv",
       "effect": "Each stage of this Pokémon's stat modifiers acts as two stages.  These doubled stages are still limited to a minimum of -6 and a maximum of 6.\n\nThis Pokémon can still accumulate less than -3 or more than 3 stages of stat modifiers, even though the extra ones have no effect after doubling.",
       "shortEffect": "Doubles the Pokémon's stat modifiers.  These doubled modifiers are still capped at -6 or 6 stages.",
-      "flavorText": "Doubles the effects of the Pokémon's stat changes.",
+      "flavorText": "Doubles the effects of the Pokémon’s stat changes.",
       "pokemon": [
         {
           "name": "numel",
@@ -9224,7 +9224,7 @@
       "generation": "generation-iv",
       "effect": "This Pokémon takes 1/8 of its maximum HP in damage after each turn during strong sunlight, but it heals for 1/8 of its HP each turn during rain.  This Pokémon takes 1.25× as much damage from Fire-type moves, but whenever a Water move hits it, it heals for 1/4 its maximum HP instead.",
       "shortEffect": "Causes 1/8 max HP in damage each turn during strong sunlight, but heals for 1/8 max HP during rain.  Increases damage from Fire moves to 1.25×, but absorbs Water moves, healing for 1/4 max HP.",
-      "flavorText": "Restores the Pokémon's HP in rain or when it is hit by Water-type moves. Reduces HP in harsh sunlight, and increases the damage received from Fire-type moves.",
+      "flavorText": "Restores the Pokémon’s HP in rain or when it is hit by Water-type moves. Reduces HP in harsh sunlight, and increases the damage received from Fire-type moves.",
       "pokemon": [
         {
           "name": "paras",
@@ -9638,7 +9638,7 @@
       "generation": "generation-iv",
       "effect": "This Pokémon is cured of any major status ailment after each turn during rain.",
       "shortEffect": "Cures any major status ailment after each turn during rain.",
-      "flavorText": "Cures the Pokémon's status conditions in rain.",
+      "flavorText": "Cures the Pokémon’s status conditions in rain.",
       "pokemon": [
         {
           "name": "seel",
@@ -9767,7 +9767,7 @@
       "generation": "generation-iv",
       "effect": "During strong sunlight, this Pokémon has 1.5× its Special Attack but takes 1/8 of its maximum HP in damage after each turn.",
       "shortEffect": "Increases Special Attack to 1.5× but costs 1/8 max HP after each turn during strong sunlight.",
-      "flavorText": "In harsh sunlight, the Pokémon's Sp. Atk stat is boosted, but its HP decreases every turn.",
+      "flavorText": "In harsh sunlight, the Pokémon’s Sp. Atk stat is boosted, but its HP decreases every turn.",
       "pokemon": [
         {
           "name": "charmander",
@@ -9900,7 +9900,7 @@
       "generation": "generation-iv",
       "effect": "This Pokémon's moves all act as if they were Normal-type.\n\nMoves that inflict typeless damage do so as usual.  Moves of variable type, such as Hidden Power, are affected.  They otherwise work as usual, however; Weather Ball, for example, is always forced to be Normal, but it still has doubled power and looks different during weather.\n\nAs Thunder Wave is prevented by immunities, unlike most non-damaging moves, it does not affect Ghost-type Pokémon under the effect of this ability.",
       "shortEffect": "Makes the Pokémon's moves all act Normal-type.",
-      "flavorText": "All the Pokémon’s moves become Normal type.\nThe power of those moves is boosted a little.",
+      "flavorText": "All the Pokémon’s moves become Normal type. The power of those moves is boosted a little.",
       "pokemon": [
         {
           "name": "skitty",
@@ -10493,7 +10493,7 @@
       "generation": "generation-iv",
       "effect": "In battle, this Pokémon cannot use its held item, nor will the item have any passive effect on the battle, positive or negative.  This Pokémon also cannot use Fling.\n\nThe Speed cut from the Iron Ball and the effort items (the Macho Brace, Power Weight, Power Bracer, Power Belt, Power Lens, Power Band, and Power Anklet) is unaffected.  Items that do not directly affect the battle, such as the Exp. Share, the Amulet Coin, or the Soothe Bell, work as usual.  All held items work as usual out of battle.\n\nOther moves that use the held item, such as Natural Gift and Switcheroo, work as usual.",
       "shortEffect": "Prevents the Pokémon from using its held item in battle.",
-      "flavorText": "The Pokémon can't use any held items.",
+      "flavorText": "The Pokémon can’t use any held items.",
       "pokemon": [
         {
           "name": "buneary",
@@ -10572,7 +10572,7 @@
       "generation": "generation-iv",
       "effect": "This Pokémon's moves completely ignore abilities that could hinder or prevent their effect on the target.\n\nFor example, this Pokémon's moves ignore abilities that would fully negate them, such as Water Absorb; abilities that would prevent any of their effects, such as Clear Body, Shell Armor, or Sticky Hold; and abilities that grant any general protective benefit, such as Simple, Snow Cloak, or Thick Fat.  If an ability could either hinder or help this Pokémon's moves, e.g. Dry Skin or Unaware, the ability is ignored either way.\n\nAbilities that do not fit this description, even if they could hinder moves in some other way, are not affected.  For example, Cursed Body only affects potential future uses of the move, while Liquid Ooze and Shadow Tag can only hinder a move's effect on the user.  This ablity cannot ignore type or form changes granted by abilities, for example Color Change or Forecast; nor effects that were caused by abilities but are no longer tied to an ability, such as the rain from Drizzle.  This ability cannot ignore Multitype at all.\n\nAn ability ignored by this ability is only nullified while the move is being used.  For example, this Pokémon's moves can paralyze a Pokémon with Limber, but Limber will activate and heal the paralysis immediately thereafter, and this Pokémon's Spikes are not affected by this ability after they have been placed.\n\nWhen this Pokémon enters battle, all participating trainers are notified that it has this ability.\n\nThis ability functions identically to Teravolt and Turboblaze.",
       "shortEffect": "Bypasses targets' abilities if they could hinder or prevent a move.",
-      "flavorText": "The Pokémon's moves are unimpeded by the Ability of the target.",
+      "flavorText": "The Pokémon’s moves are unimpeded by the Ability of the target.",
       "pokemon": [
         {
           "name": "pinsir",
@@ -10849,7 +10849,7 @@
       "generation": "generation-iv",
       "effect": "When this Pokémon enters battle, if one of its opponents has a move that is super effective against it, Self-Destruct, Explosion, or a one-hit knockout move, all participating trainers are notified.\n\nThe move itself is not revealed; only that there is such a move.  Moves that inflict typeless damage, such as Future Sight, and moves of variable type, such as Hidden Power, count as their listed types.  Counter, Metal Burst, Mirror Coat, and one-hit KO moves to which this Pokémon is immune do not trigger this ability.",
       "shortEffect": "Notifies all trainers upon entering battle if an opponent has a super-effective move, Self-Destruct, Explosion, or a one-hit KO move.",
-      "flavorText": "The Pokémon can sense an opposing Pokémon's dangerous moves.",
+      "flavorText": "The Pokémon can sense an opposing Pokémon’s dangerous moves.",
       "pokemon": [
         {
           "name": "eevee",
@@ -10997,7 +10997,7 @@
       "generation": "generation-iv",
       "effect": "This Pokémon ignores other Pokémon's stat modifiers for the purposes of damage and accuracy calculation.\n\nEffectively, this affects modifiers of every stat except Speed.\n\nThe power of Punishment and Stored Power is calculated as usual.  When this Pokémon hurts itself in confusion, its stat modifiers affect damage as usual.",
       "shortEffect": "Ignores other Pokémon's stat modifiers for damage and accuracy calculation.",
-      "flavorText": "When attacking, the Pokémon ignores the target's stat changes.",
+      "flavorText": "When attacking, the Pokémon ignores the target’s stat changes.",
       "pokemon": [
         {
           "name": "clefable",
@@ -11199,7 +11199,7 @@
       "generation": "generation-iv",
       "effect": "This Pokémon's Attack and Speed are halved for five turns upon entering battle.\n\nThis ability also takes effect when acquired during battle.  If this Pokémon loses its ability before the five turns are up, its Attack and Speed return to normal; if it then regains this ability without leaving battle, its Attack and Speed are halved again, but the counter keeps counting from where it was.",
       "shortEffect": "Halves Attack and Speed for five turns upon entering battle.",
-      "flavorText": "For five turns, the Pokémon's Attack and Speed stats are halved.",
+      "flavorText": "For five turns, the Pokémon’s Attack and Speed stats are halved.",
       "pokemon": [
         {
           "name": "regigigas",
@@ -11632,7 +11632,7 @@
       "generation": "generation-iv",
       "effect": "When this Pokémon enters battle, it reveals an opposing Pokémon's held item to all participating trainers.\n\nIn a double battle, if one opponent has an item, this Pokémon will Frisk that Pokémon; if both have an item, it will Frisk one at random.",
       "shortEffect": "Reveals an opponent's held item upon entering battle.",
-      "flavorText": "When it enters a battle, the Pokémon can check an opposing Pokémon's held item.",
+      "flavorText": "When it enters a battle, the Pokémon can check an opposing Pokémon’s held item.",
       "pokemon": [
         {
           "name": "wigglytuff",
@@ -11915,7 +11915,7 @@
       "generation": "generation-iv",
       "effect": "If this Pokémon is holding an elemental Plate, its type and form change to match the Plate.\n\nThis Pokémon's held item, whether or not it is a Plate, cannot be taken by Covet or Thief, nor removed by Knock Off, nor traded by Switcheroo or Trick.  Covet, Thief, and Knock Off still inflict damage against this Pokémon.  Unlike with Sticky Hold, this Pokémon cannot use Fling, Switcheroo, or Trick to lose its item itself, nor gain an item through Switcheroo or Trick if it does not have one.\n\nThis ability has no effect for any Pokémon other than Arceus.  This ability cannot be traded with Skill Swap, nor copied with Role Play or Trace, nor disabled with Gastro Acid, nor changed with Worry Seed.  This Pokémon cannot use Skill Swap or Role Play to lose its ability itself.  Mold Breaker cannot ignore this ability.\n\nIf a Pokémon Transforms into an Arceus with this ability, it will Transform into Arceus's default, Normal-type form.  If the Transforming Pokémon is holding a Plate, this ability will then activate and change the Pokémon into the corresponding form.",
       "shortEffect": "Changes Arceus's type and form to match its held Plate.",
-      "flavorText": "Changes the Pokémon's type to match the plate it holds.",
+      "flavorText": "Changes the Pokémon’s type to match the plate it holds.",
       "pokemon": [
         {
           "name": "arceus",
@@ -11934,7 +11934,7 @@
       "generation": "generation-iv",
       "effect": "Friendly Pokémon have 1.5× their Attack and Special Defense during strong sunlight if any friendly Pokémon has this ability.\n\nUnlike Forecast, Multitype, and Zen Mode, this ability is not tied to its Pokémon's form change; Cherrim will switch between its forms even if it loses this ability.  As such, this ability also works if obtained by a Pokémon other than Cherrim.",
       "shortEffect": "Increases friendly Pokémon's Attack and Special Defense to 1.5× during strong sunlight.",
-      "flavorText": "Boosts the Attack and Sp. Def stats of itself\nand allies in harsh sunlight.",
+      "flavorText": "Boosts the Attack and Sp. Def stats of the Pokémon and its allies in harsh sunlight.",
       "pokemon": [
         {
           "name": "cherrim",
@@ -11972,7 +11972,7 @@
       "generation": "generation-v",
       "effect": "Whenever a move makes contact with this Pokémon, if it does not have a held item, it steals the attacker's held item.\n\nThis Pokémon cannot steal upon being knocked out.  It can steal if the attacker has a Substitute, but cannot steal when its own Substitute is hit.  If a move hits multiple times, only the last hit triggers this ability.  If this Pokémon is wild, it cannot steal from a trained Pokémon.",
       "shortEffect": "Steals attacking Pokémon's held items on contact.",
-      "flavorText": "The Pokémon steals the held item from attackers that made direct contact with it.",
+      "flavorText": "The Pokémon steals the held item from attackers that make direct contact with it.",
       "pokemon": [
         {
           "name": "sneasel",
@@ -12066,7 +12066,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon's moves with extra effects have 1.3× their power, but lose their extra effects.\n\nAn effect chance is a move's chance to inflict a status ailment, cause a stat change, or make the target flinch in addition to the move's main effect. For example, Thunder Shock's paralysis is an extra effect, but Thunder Wave's is not, nor are Knock Off's item removal and Air Cutter's increased critical hit rate.\n\nMoves that lower the user's stats are unaffected.",
       "shortEffect": "Strengthens moves with extra effects to 1.3× their power, but prevents their extra effects.",
-      "flavorText": "Removes any additional effects from the Pokémon's moves, but increases the moves' power.",
+      "flavorText": "Removes any additional effects from the Pokémon’s moves, but increases the moves’ power.",
       "pokemon": [
         {
           "name": "nidoqueen",
@@ -12265,7 +12265,7 @@
       "generation": "generation-v",
       "effect": "Whenever this Pokémon's stats would be raised, they are instead lowered by the same amount, and vice versa.",
       "shortEffect": "Inverts stat changes.",
-      "flavorText": "Reverses any stat changes affecting the Pokémon so that attempts to boost its stats instead lower them—and attempts to lower its stats will boost them.",
+      "flavorText": "Reverses any stat changes affecting the Pokémon so that attempts to boost its stats instead lower them— and attempts to lower its stats will boost them.",
       "pokemon": [
         {
           "name": "shuckle",
@@ -12597,7 +12597,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon's Attack and Special Attack are halved when it has half its HP or less.",
       "shortEffect": "Halves Attack and Special Attack at 50% max HP or less.",
-      "flavorText": "Halves the Pokémon’s Attack and Sp. Atk stats\nwhen its HP becomes half or less.",
+      "flavorText": "Halves the Pokémon’s Attack and Sp. Atk stats when its HP drops to half or less.",
       "pokemon": [
         {
           "name": "archen",
@@ -12710,7 +12710,7 @@
       "generation": "generation-v",
       "effect": "Friendly Pokémon next to this Pokémon in double and triple battles each have a 30% chance of being cured of any major status ailment after each turn.",
       "shortEffect": "Has a 30% chance of curing each adjacent ally of any major status ailment after each turn.",
-      "flavorText": "Sometimes cures the status conditions of the Pokémon's allies.",
+      "flavorText": "Sometimes cures the status conditions of the Pokémon’s allies.",
       "pokemon": [
         {
           "name": "chansey",
@@ -12848,7 +12848,7 @@
       "generation": "generation-v",
       "effect": "Whenever a physical move hits this Pokémon, its Speed rises one stage and its Defense falls one stage.\n\nThis ability triggers on every hit of a multiple-hit move.",
       "shortEffect": "Raises Speed and lowers Defense by one stage each upon being hit by a physical move.",
-      "flavorText": "The Pokémon's Defense stat is lowered when it takes damage from physical moves, but its Speed stat is sharply boosted.",
+      "flavorText": "The Pokémon’s Defense stat is lowered when it takes damage from physical moves, but its Speed stat is sharply boosted.",
       "pokemon": [
         {
           "name": "onix",
@@ -12987,7 +12987,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon has double the usual weight for its species.",
       "shortEffect": "Doubles the Pokémon's weight.",
-      "flavorText": "Doubles the Pokémon's weight.",
+      "flavorText": "Doubles the Pokémon’s weight.",
       "pokemon": [
         {
           "name": "aron",
@@ -13051,7 +13051,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon has half the usual weight for its species.",
       "shortEffect": "Halves the Pokémon's weight.",
-      "flavorText": "Halves the Pokémon's weight.",
+      "flavorText": "Halves the Pokémon’s weight.",
       "pokemon": [
         {
           "name": "scizor",
@@ -13385,7 +13385,7 @@
       "generation": "generation-v",
       "effect": "After each turn, one of this Pokémon's stats at random rises two stages, and another falls one stage.\n\nIf a stat is already at 6 or -6 stages, it will not be chosen to be increased or decreased, respectively.",
       "shortEffect": "Raises a random stat two stages and lowers another one stage after each turn.",
-      "flavorText": "Every turn, one of the Pokémon's stats will be boosted sharply but another stat will be lowered.",
+      "flavorText": "Every turn, one of the Pokémon’s stats will be boosted sharply but another stat will be lowered.",
       "pokemon": [
         {
           "name": "remoraid",
@@ -13895,7 +13895,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon's Speed is doubled during a sandstorm, and it does not take sandstorm damage, regardless of type.",
       "shortEffect": "Doubles Speed during a sandstorm.  Protects against sandstorm damage.",
-      "flavorText": "Boosts the Pokémon's Speed stat in a sandstorm.",
+      "flavorText": "Boosts the Pokémon’s Speed stat in a sandstorm.",
       "pokemon": [
         {
           "name": "sandshrew",
@@ -13998,7 +13998,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon's moves have 1.3× their power when it moves last in a turn.\n\nFuture Sight and Doom Desire are unaffected.",
       "shortEffect": "Strengthens moves to 1.3× their power when moving last.",
-      "flavorText": "Boosts the power of the Pokémon's move if it is the last to act that turn.",
+      "flavorText": "Boosts the power of the Pokémon’s move if it is the last to act that turn.",
       "pokemon": [
         {
           "name": "magnemite",
@@ -14072,7 +14072,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon, upon being sent out, appears to have the species, nickname, and Poké Ball of the last Pokémon in the party that is able to battle.  This illusion breaks upon being hit by a damaging move.\n\nOther damage, e.g. from weather or Spikes, does not break the illusion, nor does damage done to a Substitute.\n\nIf the party order becomes temporarily shuffled around as Pokémon are switched out in battle, this ability chooses the last Pokémon according to that shuffled order.",
       "shortEffect": "Takes the appearance of the last conscious party Pokémon upon being sent out until hit by a damaging move.",
-      "flavorText": "The Pokémon fools opponents by entering battle disguised as the last Pokémon in its Trainer's party.",
+      "flavorText": "The Pokémon fools opponents by entering battle disguised as the last Pokémon in its Trainer’s party.",
       "pokemon": [
         {
           "name": "zorua",
@@ -14106,7 +14106,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon transforms into a random opponent upon entering battle.  This effect is identical to the move Transform.",
       "shortEffect": "Transforms upon entering battle.",
-      "flavorText": "The Pokémon transforms itself into the Pokémon it's facing.",
+      "flavorText": "The Pokémon transforms itself into the Pokémon it’s facing.",
       "pokemon": [
         {
           "name": "ditto",
@@ -14125,7 +14125,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon's moves ignore Light Screen, Reflect, and Safeguard.",
       "shortEffect": "Bypasses Light Screen, Reflect, and Safeguard.",
-      "flavorText": "The Pokémon's moves are unaffected by the target's barriers, substitutes, and the like.",
+      "flavorText": "The Pokémon’s moves are unaffected by the target’s barriers, substitutes, and the like.",
       "pokemon": [
         {
           "name": "zubat",
@@ -14274,7 +14274,7 @@
       "generation": "generation-v",
       "effect": "Whenever a contact move hits this Pokémon, the attacking Pokémon's ability changes to Mummy.\n\nMultitype is unaffected.  If a Pokémon with Moxie knocks this Pokémon out, the former's ability will change without taking effect.",
       "shortEffect": "Changes attacking Pokémon's abilities to Mummy on contact.",
-      "flavorText": "Contact with the Pokémon changes the attacker’s\nAbility to Mummy.",
+      "flavorText": "Contact with the Pokémon changes the attacker’s Ability to Mummy.",
       "pokemon": [
         {
           "name": "yamask",
@@ -14763,7 +14763,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon's non-damaging moves have their priority increased by one stage.",
       "shortEffect": "Raises non-damaging moves' priority by one stage.",
-      "flavorText": "Gives priority to the Pokémon's status moves.",
+      "flavorText": "Gives priority to the Pokémon’s status moves.",
       "pokemon": [
         {
           "name": "murkrow",
@@ -14877,7 +14877,7 @@
       "generation": "generation-v",
       "effect": "During a sandstorm, this Pokémon's Rock-, Ground-, and Steel-type moves have 1.3× their base power.  This Pokémon does not take sandstorm damage, regardless of type.",
       "shortEffect": "Strengthens Rock, Ground, and Steel moves to 1.3× their power during a sandstorm.  Protects against sandstorm damage.",
-      "flavorText": "Boosts the power of Rock-, Ground-, and Steel-type moves in a sandstorm. ",
+      "flavorText": "Boosts the power of Rock-, Ground-, and Steel-type moves in a sandstorm.",
       "pokemon": [
         {
           "name": "diglett",
@@ -14981,7 +14981,7 @@
       "generation": "generation-v",
       "effect": "Whenever a move makes contact with this Pokémon, the move's user takes 1/8 of its maximum HP in damage.\n\nThis ability functions identically to Rough Skin.",
       "shortEffect": "Damages attacking Pokémon for 1/8 their max HP on contact.",
-      "flavorText": "Inflicts damage on the attacker upon contact with\niron barbs.",
+      "flavorText": "The Pokémon’s iron barbs damage the attacker if it makes direct contact.",
       "pokemon": [
         {
           "name": "ferroseed",
@@ -15015,7 +15015,7 @@
       "generation": "generation-v",
       "effect": "This Pokémon switches between Standard Mode and Zen Mode after each turn depending on its HP.  Below 50% of its maximum HP, it switches to Zen Mode, and at 50% or above, it switches to Standard Mode.\n\nThis Pokémon returns to Standard Mode upon leaving battle or losing this ability.  This ability has no effect if this Pokémon is not a Darmanitan.",
       "shortEffect": "Changes Darmanitan's form after each turn depending on its HP: Zen Mode below 50% max HP, and Standard Mode otherwise.",
-      "flavorText": "Changes the Pokémon’s shape when HP is half\nor less.",
+      "flavorText": "Changes the Pokémon’s shape when its HP drops to half or less.",
       "pokemon": [
         {
           "name": "darmanitan-standard",
@@ -15049,7 +15049,7 @@
       "generation": "generation-v",
       "effect": "All friendly Pokémon's moves, including this Pokémon's own moves, have 1.1× their usual accuracy while this Pokémon is in battle.",
       "shortEffect": "Increases moves' accuracy to 1.1× for friendly Pokémon.",
-      "flavorText": "Boosts the accuracy of its allies and itself.",
+      "flavorText": "Boosts the accuracy of the Pokémon and its allies.",
       "pokemon": [
         {
           "name": "victini",
@@ -15209,7 +15209,7 @@
       "generation": "generation-vi",
       "effect": "Restores HP upon eating a Berry, in addition to the Berry's effect.",
       "shortEffect": "Restores HP upon eating a Berry, in addition to the Berry's effect.",
-      "flavorText": "The Pokémon's HP is restored when it eats any Berry, in addition to the Berry's usual effect.",
+      "flavorText": "The Pokémon’s HP is restored when it eats any Berry, in addition to the Berry’s usual effect.",
       "pokemon": [
         {
           "name": "bunnelby",
@@ -15258,7 +15258,7 @@
       "generation": "generation-vi",
       "effect": "Changes the bearer's type to match each move it uses.\n\nThe type change takes place just before the move is used.",
       "shortEffect": "Changes the bearer's type to match each move it uses.",
-      "flavorText": "Changes the Pokémon's type to the type of the move it's about to use. This works only once each time the Pokémon enters battle.",
+      "flavorText": "Changes the Pokémon’s type to the type of the move it’s about to use. This works only once each time the Pokémon enters battle.",
       "pokemon": [
         {
           "name": "kecleon",
@@ -15454,7 +15454,7 @@
       "generation": "generation-vi",
       "effect": "Raises Special Attack by two stages upon having any stat lowered.",
       "shortEffect": "Raises Special Attack by two stages upon having any stat lowered.",
-      "flavorText": "Boosts the Pokémon's Sp. Atk stat sharply when its stats are lowered by an opposing Pokémon.",
+      "flavorText": "Boosts the Pokémon’s Sp. Atk stat sharply when its stats are lowered by an opposing Pokémon.",
       "pokemon": [
         {
           "name": "jigglypuff",
@@ -15543,7 +15543,7 @@
       "generation": "generation-vi",
       "effect": "Strengthens biting moves to 1.5× their power.",
       "shortEffect": "Strengthens biting moves to 1.5× their power.",
-      "flavorText": "The Pokémon's strong jaw boosts the power of its biting moves.",
+      "flavorText": "The Pokémon’s strong jaw boosts the power of its biting moves.",
       "pokemon": [
         {
           "name": "tyrunt",
@@ -15622,7 +15622,7 @@
       "generation": "generation-vi",
       "effect": "Turns the bearer's Normal-type moves into Ice-type moves.  Moves changed by this ability have 1.3× their power.",
       "shortEffect": "Turns the bearer's Normal moves into Ice moves and strengthens them to 1.3× their power.",
-      "flavorText": "Normal-type moves become Ice-type moves.\nThe power of those moves is boosted a little.",
+      "flavorText": "Normal-type moves become Ice-type moves. The power of those moves is boosted a little.",
       "pokemon": [
         {
           "name": "amaura",
@@ -15720,7 +15720,7 @@
       "generation": "generation-vi",
       "effect": "Changes Aegislash to Blade Forme before using a damaging move, or Shield Forme before using King’s Shield.",
       "shortEffect": "Changes Aegislash to Blade Forme before using a damaging move, or Shield Forme before using King’s Shield.",
-      "flavorText": "The Pokémon changes its form to Blade Forme when\nit uses an attack move and changes to Shield Forme\nwhen it uses King’s Shield.",
+      "flavorText": "The Pokémon changes its form to Blade Forme when it uses an attack move and changes to Shield Forme when it uses King’s Shield.",
       "pokemon": [
         {
           "name": "aegislash-shield",
@@ -15744,7 +15744,7 @@
       "generation": "generation-vi",
       "effect": "Raises Flying moves' priority by one stage.",
       "shortEffect": "Raises Flying moves' priority by one stage.",
-      "flavorText": "Gives priority to the Pokémon's Flying-type moves while its HP is full.",
+      "flavorText": "Gives priority to the Pokémon’s Flying-type moves while its HP is full.",
       "pokemon": [
         {
           "name": "fletchling",
@@ -15802,7 +15802,7 @@
       "generation": "generation-vi",
       "effect": "Boosts Defense while Grassy Terrain is in effect.",
       "shortEffect": "Boosts Defense while Grassy Terrain is in effect.",
-      "flavorText": "Boosts the Pokémon's Defense stat on Grassy Terrain.",
+      "flavorText": "Boosts the Pokémon’s Defense stat on Grassy Terrain.",
       "pokemon": [
         {
           "name": "skiddo",
@@ -15958,7 +15958,7 @@
       "generation": "generation-vi",
       "effect": "Lowers attacking Pokémon's Speed by one stage on contact.",
       "shortEffect": "Lowers attacking Pokémon's Speed by one stage on contact.",
-      "flavorText": "Contact with the Pokémon lowers the attacker's Speed stat.",
+      "flavorText": "Contact with the Pokémon lowers the attacker’s Speed stat.",
       "pokemon": [
         {
           "name": "goomy",
@@ -16007,7 +16007,7 @@
       "generation": "generation-vi",
       "effect": "Turns the bearer's Normal-type moves into Flying-type moves.  Moves changed by this ability have 1.3× their power.",
       "shortEffect": "Turns the bearer's Normal moves into Flying moves and strengthens them to 1.3× their power.",
-      "flavorText": "Normal-type moves become Flying-type moves.\nThe power of those moves is boosted a little.",
+      "flavorText": "Normal-type moves become Flying-type moves. The power of those moves is boosted a little.",
       "pokemon": [
         {
           "name": "pinsir-mega",
@@ -16031,7 +16031,7 @@
       "generation": "generation-vi",
       "effect": "Lets the bearer hit twice with damaging moves.  The second hit has half power.",
       "shortEffect": "Lets the bearer hit twice with damaging moves.  The second hit has half power.",
-      "flavorText": "Parent and child each attacks.",
+      "flavorText": "The parent and child attack one after the other.",
       "pokemon": [
         {
           "name": "kangaskhan-mega",
@@ -16050,7 +16050,7 @@
       "generation": "generation-vi",
       "effect": "Strengthens Dark moves for all friendly and opposing Pokémon.",
       "shortEffect": "Strengthens Dark moves to 1.33× their power for all friendly and opposing Pokémon.",
-      "flavorText": "Powers up each Pokémon’s Dark-type moves.",
+      "flavorText": "Powers up the Dark-type moves of all Pokémon on the field.",
       "pokemon": [
         {
           "name": "yveltal",
@@ -16069,7 +16069,7 @@
       "generation": "generation-vi",
       "effect": "Strengthens Fairy moves for all friendly and opposing Pokémon.",
       "shortEffect": "Strengthens Fairy moves to 1.33× their power for all friendly and opposing Pokémon.",
-      "flavorText": "Powers up each Pokémon’s Fairy-type moves.",
+      "flavorText": "Powers up the Fairy-type moves of all Pokémon on the field.",
       "pokemon": [
         {
           "name": "xerneas",
@@ -16093,7 +16093,7 @@
       "generation": "generation-vi",
       "effect": "While this Pokémon is on the field, Dark Aura and Fairy Aura weaken moves of their respective types to 2/3 their power, rather than strengthening them.",
       "shortEffect": "Makes Dark Aura and Fairy Aura weaken moves of their respective types.",
-      "flavorText": "The effects of “Aura” Abilities are reversed\nto lower the power of affected moves.",
+      "flavorText": "The effects of “Aura” Abilities are reversed to lower the power of affected moves.",
       "pokemon": [
         {
           "name": "zygarde-50",
@@ -16117,7 +16117,7 @@
       "generation": "generation-vi",
       "effect": "When this Pokémon enters battle or gains this ability, the weather becomes heavy rain.  Heavy rain has all the properties of Rain Dance and also causes damaging Fire moves to fail.\n\nHeavy rain ends when this Pokémon leaves battle or loses this ability, or when this ability is nullified.  The weather cannot otherwise be changed except by the effects of Delta Stream and Desolate Land.\n\nAir Lock and Cloud Nine will prevent the effects of heavy rain, including allowing Fire moves to work, but will not allow the weather to be changed.",
       "shortEffect": "Creates heavy rain, which has all the properties of Rain Dance, cannot be replaced, and causes damaging Fire moves to fail.",
-      "flavorText": "The Pokémon changes the weather to nullify\nFire-type attacks.",
+      "flavorText": "The Pokémon changes the weather to nullify Fire-type attacks.",
       "pokemon": [
         {
           "name": "kyogre-primal",
@@ -16136,7 +16136,7 @@
       "generation": "generation-vi",
       "effect": "When this Pokémon enters battle or gains this ability, the weather becomes extremely harsh sunlight.  Extremely harsh sunlight has all the properties of Sunny Day and also causes damaging Water moves to fail.\n\nExtremely harsh sunlight ends when this Pokémon leaves battle or loses this ability, or when this ability is nullified.  The weather cannot otherwise be changed except by the effects of Delta Stream and Primordial Sea.\n\nAir Lock and Cloud Nine will prevent the effects of extremely harsh sunlight, including allowing Water moves to work, but will not allow the weather to be changed.",
       "shortEffect": "Creates extremely harsh sunlight, which has all the properties of Sunny Day, cannot be replaced, and causes damaging Water moves to fail.",
-      "flavorText": "The Pokémon changes the weather to nullify\nWater-type attacks.",
+      "flavorText": "The Pokémon changes the weather to nullify Water-type attacks.",
       "pokemon": [
         {
           "name": "groudon-primal",
@@ -16155,7 +16155,7 @@
       "generation": "generation-vi",
       "effect": "When this Pokémon enters battle or gains this ability, the weather becomes a mysterious air current.  A mysterious air current causes moves to not be super effective against Flying; they do neutral damage instead.  Anticipation and Stealth Rock are not affected.\n\nThe mysterious air current ends when this Pokémon leaves battle or loses this ability, or when this ability is nullified.  The weather cannot otherwise be changed except by the effects of Desolate Land and Primordial Sea.\n\nAir Lock and Cloud Nine will prevent the effect of a mysterious air current, but will not allow the weather to be changed.",
       "shortEffect": "Creates a mysterious air current, which cannot be replaced and causes moves to never be super effective against Flying Pokémon.",
-      "flavorText": "The Pokémon changes the weather to eliminate all\nof the Flying type’s weaknesses.",
+      "flavorText": "The Pokémon changes the weather so that no moves are super effective against the Flying type.",
       "pokemon": [
         {
           "name": "rayquaza-mega",
@@ -16203,7 +16203,7 @@
       "generation": "generation-vii",
       "effect": "After this Pokémon is hit by a move, if that move caused this Pokémon's HP to drop below half, it switches out.",
       "shortEffect": "This Pokémon automatically switches out when its HP drops below half.",
-      "flavorText": "The Pokémon cowardly switches out when its HP\nbecomes half or less.",
+      "flavorText": "The Pokémon cowardly switches out when its HP drops to half or less.",
       "pokemon": [
         {
           "name": "wimpod",
@@ -16222,7 +16222,7 @@
       "generation": "generation-vii",
       "effect": "After this Pokémon is hit by a move, if that move caused this Pokémon's HP to drop below half, it switches out.",
       "shortEffect": "This Pokémon automatically switches out when its HP drops below half.",
-      "flavorText": "The Pokémon, sensing danger, switches out when its\nHP becomes half or less.",
+      "flavorText": "The Pokémon, sensing danger, switches out when its HP drops to half or less.",
       "pokemon": [
         {
           "name": "golisopod",
@@ -16265,7 +16265,7 @@
       "generation": "generation-vii",
       "effect": "This Pokémon's moves critical hit against poisoned targets.",
       "shortEffect": "This Pokémon's moves critical hit against poisoned targets.",
-      "flavorText": "The Pokémon's attacks become critical hits if the target is poisoned.",
+      "flavorText": "The Pokémon’s attacks become critical hits if the target is poisoned.",
       "pokemon": [
         {
           "name": "mareanie",
@@ -16480,7 +16480,7 @@
       "generation": "generation-vii",
       "effect": "Whenever this Pokémon takes damage from a move that causes its HP to drop below 50%, its Special Attack rises by one stage.",
       "shortEffect": "Raises this Pokémon's Special Attack by one stage every time its HP drops below half.",
-      "flavorText": "Boosts the Pokémon's Sp. Atk stat when it takes a hit that causes its HP to drop to half or less.",
+      "flavorText": "Boosts the Pokémon’s Sp. Atk stat when it takes a hit that causes its HP to drop to half or less.",
       "pokemon": [
         {
           "name": "drampa",
@@ -16509,7 +16509,7 @@
       "generation": "generation-vii",
       "effect": "During Hail, this Pokémon has double Speed.",
       "shortEffect": "During Hail, this Pokémon has double Speed.",
-      "flavorText": "Boosts the Pokémon's Speed stat in snow.",
+      "flavorText": "Boosts the Pokémon’s Speed stat in snow.",
       "pokemon": [
         {
           "name": "cubchoo",
@@ -16664,7 +16664,7 @@
       "generation": "generation-vii",
       "effect": "Doubles this Pokémon's Speed on Electric Terrain.",
       "shortEffect": "Doubles this Pokémon's Speed on Electric Terrain.",
-      "flavorText": "Doubles the Pokémon's Speed stat on Electric Terrain.",
+      "flavorText": "Doubles the Pokémon’s Speed stat on Electric Terrain.",
       "pokemon": [
         {
           "name": "raichu-alola",
@@ -16683,7 +16683,7 @@
       "generation": "generation-vii",
       "effect": "If this Pokémon is a Wishiwashi and level 20 or above, then when it enters battle and at the start of each turn, it becomes Schooling Form if its HP is 25% or higher and Solo Form otherwise.\n\nThis ability cannot be replaced, copied, or nullified.",
       "shortEffect": "Wishiwashi becomes Schooling Form when its HP is 25% or higher.",
-      "flavorText": "When it has a lot of HP, the Pokémon forms a\npowerful school. It stops schooling when its HP\nis low.",
+      "flavorText": "When it has a lot of HP, the Pokémon forms a powerful school. It stops schooling when its HP is low.",
       "pokemon": [
         {
           "name": "wishiwashi-solo",
@@ -16765,7 +16765,7 @@
       "generation": "generation-vii",
       "effect": "Transforms 10% or 50% Zygarde into Complete Forme when its HP is below 50%.\n\nThis ability cannot be copied or replaced.  This ability only takes effect for Zygarde.",
       "shortEffect": "Transforms 10% or 50% Zygarde into Complete Forme when its HP is below 50%.",
-      "flavorText": "Other Cells gather to aid when its HP becomes\nhalf or less. Then the Pokémon changes\nits form to Complete Forme.",
+      "flavorText": "Cells gather to aid the Pokémon when its HP drops to half or less, causing it to change into its Complete Forme.",
       "pokemon": [
         {
           "name": "zygarde-10-power-construct",
@@ -16794,7 +16794,7 @@
       "generation": "generation-vii",
       "effect": "This Pokémon's moves and item ignore the usual immunity of Poison and Steel Pokémon when attempting to inflict poison.",
       "shortEffect": "This Pokémon can inflict poison on Poison and Steel Pokémon.",
-      "flavorText": "The Pokémon can poison the target even if it's a Steel or Poison type.",
+      "flavorText": "The Pokémon can poison the target even if it’s a Steel or Poison type.",
       "pokemon": [
         {
           "name": "salandit",
@@ -16852,7 +16852,7 @@
       "generation": "generation-vii",
       "effect": "When an opposing Pokémon attempts to use a move that targets this Pokémon or an ally, and that move has priority, it will fail.",
       "shortEffect": "Opposing Pokémon cannot use priority attacks.",
-      "flavorText": "When the Pokémon uses Surf or Dive, it will come back with prey. When it takes damage, it will spit out the prey to attack.",
+      "flavorText": "The Pokémon’s majesty pressures opponents and makes them unable to use priority moves against the Pokémon or its allies.",
       "pokemon": [
         {
           "name": "tsareena",
@@ -16871,7 +16871,7 @@
       "generation": "generation-vii",
       "effect": "When this Pokémon faints from an opponent's move, that opponent takes damage equal to the HP this Pokémon had remaining.",
       "shortEffect": "When this Pokémon faints from an opponent's move, that opponent takes damage equal to the HP this Pokémon had remaining.",
-      "flavorText": "Damages the attacker landing the finishing hit\nby the amount equal to its last HP.",
+      "flavorText": "When the Pokémon is knocked out, it damages its attacker by the amount equal to the HP it had left before it was hit.",
       "pokemon": [
         {
           "name": "pyukumuku",
@@ -17011,7 +17011,7 @@
       "generation": "generation-vii",
       "effect": "This Pokémon's Special Attack rises by one stage every time any Pokémon faints.",
       "shortEffect": "This Pokémon's Special Attack rises by one stage every time any Pokémon faints.",
-      "flavorText": "Boosts the Pokémon's Sp. Atk stat every time another Pokémon faints.",
+      "flavorText": "Boosts the Pokémon’s Sp. Atk stat every time another Pokémon faints.",
       "pokemon": [
         {
           "name": "magearna",
@@ -17035,7 +17035,7 @@
       "generation": "generation-vii",
       "effect": "When this Pokémon takes regular damage from a contact move, the attacking Pokémon's Speed lowers by one stage.",
       "shortEffect": "When this Pokémon takes regular damage from a contact move, the attacking Pokémon's Speed lowers by one stage.",
-      "flavorText": "Contact with the Pokémon lowers the attacker's Speed stat.",
+      "flavorText": "Contact with the Pokémon lowers the attacker’s Speed stat.",
       "pokemon": [
         {
           "name": "diglett-alola",
@@ -17102,7 +17102,7 @@
       "generation": "generation-vii",
       "effect": "Raises this Pokémon's highest stat by one stage when it faints another Pokémon.",
       "shortEffect": "Raises this Pokémon's highest stat by one stage when it faints another Pokémon.",
-      "flavorText": "The Pokémon boosts its most proficient stat each\ntime it knocks out a Pokémon.",
+      "flavorText": "Boosts the Pokémon’s most proficient stat every time it knocks out a target.",
       "pokemon": [
         {
           "name": "nihilego",
@@ -17171,7 +17171,7 @@
       "generation": "generation-vii",
       "effect": "Changes this Pokémon's type to match its held Memory.\n\nThis ability cannot be copied, replaced, or nullified.  This ability only takes effect for Silvally.",
       "shortEffect": "Changes this Pokémon's type to match its held Memory.",
-      "flavorText": "Changes the Pokémon’s type to match the\nmemory disc it holds.",
+      "flavorText": "Changes the Pokémon’s type to match the memory disc it holds.",
       "pokemon": [
         {
           "name": "silvally",
@@ -17311,7 +17311,7 @@
       "generation": "generation-vii",
       "effect": "This Pokémon's stats cannot be lowered by other Pokémon's moves or abilities.  This effect only applies to normal stat modifications and not more exotic effects such as Topsy-Turvy or Power Swap.\n\nThis Ability is not bypassed by Mold Breaker, Teravolt, or Turboblaze.",
       "shortEffect": "Other Pokémon cannot lower this Pokémon's stats.",
-      "flavorText": "Prevents other Pokémon’s moves or Abilities from\nlowering the Pokémon’s stats.",
+      "flavorText": "Prevents other Pokémon’s moves or Abilities from lowering the Pokémon’s stats.",
       "pokemon": [
         {
           "name": "solgaleo",
@@ -17330,7 +17330,7 @@
       "generation": "generation-vii",
       "effect": "When this Pokémon has full HP, regular damage (not fixed damage!) from moves is halved.\n\nThis ability cannot be nullified.",
       "shortEffect": "When this Pokémon has full HP, regular damage from moves is halved.",
-      "flavorText": "Reduces the amount of damage the Pokémon takes\nwhile its HP is full.",
+      "flavorText": "Reduces the amount of damage the Pokémon takes while its HP is full.",
       "pokemon": [
         {
           "name": "lunala",
@@ -17349,7 +17349,7 @@
       "generation": "generation-vii",
       "effect": "Super-effective damage this Pokémon takes is reduced to 0.75×.\n\nThis Ability is not bypassed by Mold Breaker, Teravolt, or Turboblaze.",
       "shortEffect": "Reduces super-effective damage to 0.75×.",
-      "flavorText": "Reduces the power of supereffective attacks taken.",
+      "flavorText": "Reduces the power of supereffective attacks that hit the Pokémon.",
       "pokemon": [
         {
           "name": "necrozma",
@@ -17378,7 +17378,7 @@
       "generation": "generation-vii",
       "effect": "Increases super-effective damage dealt to 1.25×.",
       "shortEffect": "Increases super-effective damage dealt to 1.25×.",
-      "flavorText": "Powers up moves that are super effective.",
+      "flavorText": "Powers up the Pokémon’s supereffective attacks even further.",
       "pokemon": [
         {
           "name": "necrozma-ultra",
@@ -17445,7 +17445,7 @@
       "generation": "generation-viii",
       "effect": "Changes the Pokémon’s type to the type of the move it’s about to use. This works only once each time the Pokémon enters battle.",
       "shortEffect": "Libero changes the Pokémon's type to that of its previously used attack.",
-      "flavorText": "Changes the Pokémon's type to the type of the move it's about to use. This works only once each time the Pokémon enters battle.",
+      "flavorText": "Changes the Pokémon’s type to the type of the move it’s about to use. This works only once each time the Pokémon enters battle.",
       "pokemon": [
         {
           "name": "scorbunny",
@@ -17479,7 +17479,7 @@
       "generation": "generation-viii",
       "effect": "At any time after the first Poké Ball is thrown and fails to catch a Pokémon, at the end of a turn, if a Pokémon with Ball Fetch is on the field and not holding another item, it will pick up the same type of ball as the first one thrown.",
       "shortEffect": "If the Pokémon is not holding an item, it will fetch the Poké Ball from the first failed throw of the battle.",
-      "flavorText": "If the Pokémon is not holding an item, it will fetch\nthe Poké Ball from the first failed throw\nof the battle.",
+      "flavorText": "If the Pokémon is not holding an item, it will fetch the Poké Ball from the first failed throw of the battle.",
       "pokemon": [
         {
           "name": "yamper",
@@ -17498,7 +17498,7 @@
       "generation": "generation-viii",
       "effect": "When the Pokémon is hit by an attack, it scatters cotton fluff around and lowers the Speed stats of all Pokémon except itself.",
       "shortEffect": "When Ignores moves and abilities that draw in moves.",
-      "flavorText": "When the Pokémon is hit by an attack, it scatters\ncotton fluff around and lowers the Speed stat of\nall Pokémon except itself.",
+      "flavorText": "When the Pokémon is hit by an attack, it scatters cotton fluff around and lowers the Speed stats of all Pokémon except itself.",
       "pokemon": [
         {
           "name": "gossifleur",
@@ -17522,7 +17522,7 @@
       "generation": "generation-viii",
       "effect": "Ignores the effects of opposing Pokémon’s Abilities and moves that draw in moves.",
       "shortEffect": "Ignores moves and abilities that draw in moves.",
-      "flavorText": "Ignores the effects of opposing Pokémon's Abilities and moves that draw in moves.",
+      "flavorText": "Ignores the effects of opposing Pokémon’s Abilities and moves that draw in moves.",
       "pokemon": [
         {
           "name": "arrokuda",
@@ -17570,7 +17570,7 @@
       "generation": "generation-viii",
       "effect": "When the Pokémon uses Surf or Dive, it will come back with prey. When it takes damage, it will spit out the prey to attack.",
       "shortEffect": "If a Cramorant with Gulp Missile uses Surf or Dive, it catches prey and changes its form depending on its remaining HP.",
-      "flavorText": "When the Pokémon uses Surf or Dive, it will come back\nwith prey. When it takes damage, it will spit out the prey\nto attack.",
+      "flavorText": "When the Pokémon uses Surf or Dive, it will come back with prey. When it takes damage, it will spit out the prey to attack.",
       "pokemon": [
         {
           "name": "cramorant",
@@ -17701,7 +17701,7 @@
       "generation": "generation-viii",
       "effect": "The Pokémon creates a sandstorm when it’s hit by an attack.",
       "shortEffect": "Creates a sandstorm when hit by an attack.",
-      "flavorText": "The Pokémon creates a sandstorm when it's hit by an attack.",
+      "flavorText": "The Pokémon creates a sandstorm when it’s hit by an attack.",
       "pokemon": [
         {
           "name": "silicobra",
@@ -17793,7 +17793,7 @@
       "generation": "generation-viii",
       "effect": "When an Eiscue that's in its Ice Face form is hit by a physical move, it takes no damage and changes into its Noice Face form. If a hailstorm or snowstorm begins while Eiscue is in its Noice Face form, or if it is sent out in its Noice Face form during hail, it will immediately revert to its Ice Face form.",
       "shortEffect": "The Pokémon’s ice head can take a physical attack as a substitute, but the attack also changes the Pokémon’s appearance. The ice will be restored when it snows.",
-      "flavorText": "The Pokémon's ice head can take a physical attack as a substitute, but the attack also changes the Pokémon's appearance. The ice will be restored when it snows.",
+      "flavorText": "The Pokémon’s ice head can take a physical attack as a substitute, but the attack also changes the Pokémon’s appearance. The ice will be restored when it snows.",
       "pokemon": [
         {
           "name": "eiscue-ice",
@@ -17855,7 +17855,7 @@
       "generation": "generation-viii",
       "effect": "When the Pokémon enters a battle, the effects of Light Screen, Reflect, and Aurora Veil are nullified for both opposing and ally Pokémon.",
       "shortEffect": "Nullifies effects of Light Screen, Reflect, and Aurora Veil.",
-      "flavorText": "When the Pokémon enters a battle, the effects of\nLight Screen, Reflect, and Aurora Veil are nullified for\nboth opposing and ally Pokémon.",
+      "flavorText": "When the Pokémon enters a battle, the effects of Light Screen, Reflect, and Aurora Veil are nullified for both opposing and ally Pokémon.",
       "pokemon": [
         {
           "name": "mr-rime",
@@ -17898,7 +17898,7 @@
       "generation": "generation-viii",
       "effect": "When the Pokémon with Perish Body is hit with a contact move, both the attacker and the Pokémon with Perish Body will faint in three turns.",
       "shortEffect": "When hit by a move that makes direct contact, the Pokémon and the attacker will faint after three turns unless they switch out of battle.",
-      "flavorText": "When hit by a move that makes direct contact,\nthe Pokémon and the attacker will faint after three turns\nunless they switch out of battle.",
+      "flavorText": "When hit by a move that makes direct contact, the Pokémon and the attacker will faint after three turns unless they switch out of battle.",
       "pokemon": [
         {
           "name": "cursola",
@@ -17917,7 +17917,7 @@
       "generation": "generation-viii",
       "effect": "The Pokémon exchanges Abilities with a Pokémon that hits it with a move that makes direct contact.",
       "shortEffect": "Swaps abilities with opponents on contact.",
-      "flavorText": "The Pokémon exchanges Abilities with a Pokémon\nthat hits it with a move that makes direct contact.",
+      "flavorText": "The Pokémon exchanges Abilities with a Pokémon that hits it with a move that makes direct contact.",
       "pokemon": [
         {
           "name": "runerigus",
@@ -17941,7 +17941,7 @@
       "generation": "generation-viii",
       "effect": "Boosts the Pokémon’s Attack stat but only allows the use of the first selected move.",
       "shortEffect": "Boosts the Pokémon's Attack stat but only allows the use of the first selected move.",
-      "flavorText": "Boosts the Pokémon’s Attack stat but only allows\nthe use of the first selected move.",
+      "flavorText": "Boosts the Pokémon’s Attack stat but only allows the use of the first selected move.",
       "pokemon": [
         {
           "name": "darmanitan-galar-standard",
@@ -17994,7 +17994,7 @@
       "generation": "generation-viii",
       "effect": "Prevents the Pokémon and its teammates from being poisoned. It also cures teammates of poisoning when it enters the battlefield.",
       "shortEffect": "Prevents the Pokémon and its allies from being poisoned.",
-      "flavorText": "Protects the Pokémon and its ally Pokémon from\nbeing poisoned.",
+      "flavorText": "Prevents the Pokémon and its allies from being poisoned.",
       "pokemon": [
         {
           "name": "ponyta-galar",
@@ -18195,7 +18195,7 @@
       "generation": "generation-viii",
       "effect": "This Pokémon has the combined effects of Unnerve and Chilling Neigh.\n\nOpposing Pokémon cannot eat held Berries while this Pokémon is in battle. Affected Pokémon can still use Bug Bite or Pluck to eat a target's Berry.\n\nWhen this Pokémon knocks out a target, it utters a chilling neigh, which boosts its Attack stat.",
       "shortEffect": "Combines the effects of Unnerve and Chilling Neigh.",
-      "flavorText": "This Ability combines the effects of both Calyrex's Unnerve Ability and Glastrier's Chilling Neigh Ability.",
+      "flavorText": "This Ability combines the effects of both Calyrex’s Unnerve Ability and Glastrier’s Chilling Neigh Ability.",
       "pokemon": [
         {
           "name": "calyrex-ice",
@@ -18214,7 +18214,7 @@
       "generation": "generation-viii",
       "effect": "This Pokémon has the combined effects of Unnerve and Grim Neigh.\n\nOpposing Pokémon cannot eat held Berries while this Pokémon is in battle. Affected Pokémon can still use Bug Bite or Pluck to eat a target's Berry.\n\nWhen this Pokémon knocks out a target, it utters a terrifying neigh, which boosts its Sp. Atk stat.",
       "shortEffect": "Combines the effects of Unnerve and Grim Neigh.",
-      "flavorText": "This Ability combines the effects of both Calyrex's Unnerve Ability and Spectrier's Grim Neigh Ability.",
+      "flavorText": "This Ability combines the effects of both Calyrex’s Unnerve Ability and Spectrier’s Grim Neigh Ability.",
       "pokemon": [
         {
           "name": "calyrex-shadow",
@@ -18233,7 +18233,7 @@
       "generation": "generation-ix",
       "effect": "Contact with the Pokémon changes the attacker’s Ability to Lingering Aroma.",
       "shortEffect": "Contact changes the attacker's Ability to Lingering Aroma.",
-      "flavorText": "Contact with the Pokémon changes the attacker's Ability to Lingering Aroma.",
+      "flavorText": "Contact with the Pokémon changes the attacker’s Ability to Lingering Aroma.",
       "pokemon": [
         {
           "name": "oinkologne-male",
@@ -18324,7 +18324,7 @@
       "generation": "generation-ix",
       "effect": "The Pokémon’s pure salt protects it from status conditions and halves the damage taken from Ghost-type moves.",
       "shortEffect": "Protects from status conditions and halves damage from Ghost-type moves.",
-      "flavorText": "The Pokémon's pure salt protects it from status conditions and halves the damage taken from Ghost-type moves.",
+      "flavorText": "The Pokémon’s pure salt protects it from status conditions and halves the damage taken from Ghost-type moves.",
       "pokemon": [
         {
           "name": "nacli",
@@ -18372,7 +18372,7 @@
       "generation": "generation-ix",
       "effect": "Boosts the Pokémon’s Attack stat if Tailwind takes effect or if the Pokémon is hit by a wind move. The Pokémon also takes no damage from wind moves.",
       "shortEffect": "Gives immunity to wind moves, and causes the Pokémon's Attack to increase by one stage when hit by one.",
-      "flavorText": "Boosts the Pokémon's Attack stat if Tailwind takes effect or if the Pokémon is hit by a wind move. The Pokémon also takes no damage from wind moves.",
+      "flavorText": "Boosts the Pokémon’s Attack stat if Tailwind takes effect or if the Pokémon is hit by a wind move. The Pokémon also takes no damage from wind moves.",
       "pokemon": [
         {
           "name": "shiftry",
@@ -18540,7 +18540,7 @@
       "generation": "generation-ix",
       "effect": "Boosts the Pokémon’s most proficient stat in harsh sunlight or if the Pokémon is holding Booster Energy.",
       "shortEffect": "Raises highest stat in harsh sunlight, or if holding Booster Energy.",
-      "flavorText": "Boosts the Pokémon's most proficient stat in harsh sunlight or if the Pokémon is holding Booster Energy.",
+      "flavorText": "Boosts the Pokémon’s most proficient stat in harsh sunlight or if the Pokémon is holding Booster Energy.",
       "pokemon": [
         {
           "name": "great-tusk",
@@ -18604,7 +18604,7 @@
       "generation": "generation-ix",
       "effect": "Boosts the Pokémon’s most proficient stat on Electric Terrain or if the Pokémon is holding Booster Energy.",
       "shortEffect": "Raises highest stat on Electric Terrain, or if holding Booster Energy.",
-      "flavorText": "Boosts the Pokémon's most proficient stat on Electric Terrain or if the Pokémon is holding Booster Energy.",
+      "flavorText": "Boosts the Pokémon’s most proficient stat on Electric Terrain or if the Pokémon is holding Booster Energy.",
       "pokemon": [
         {
           "name": "iron-treads",
@@ -18668,7 +18668,7 @@
       "generation": "generation-ix",
       "effect": "A body of pure, solid gold gives the Pokémon full immunity to other Pokémon’s status moves.",
       "shortEffect": "Gives immunity to status moves.",
-      "flavorText": "A body of pure, solid gold gives the Pokémon full immunity to other Pokémon's status moves.",
+      "flavorText": "A body of pure, solid gold gives the Pokémon full immunity to other Pokémon’s status moves.",
       "pokemon": [
         {
           "name": "gholdengo",
@@ -18687,7 +18687,7 @@
       "generation": "generation-ix",
       "effect": "The power of the Pokémon’s ruinous vessel lowers the Sp. Atk stats of all Pokémon except itself.",
       "shortEffect": "Lowers Special Attack of all Pokémon except itself.",
-      "flavorText": "The power of the Pokémon's ruinous vessel lowers the Sp. Atk stats of all Pokémon except itself.",
+      "flavorText": "The power of the Pokémon’s ruinous vessel lowers the Sp. Atk stats of all Pokémon except itself.",
       "pokemon": [
         {
           "name": "ting-lu",
@@ -18706,7 +18706,7 @@
       "generation": "generation-ix",
       "effect": "The power of the Pokémon’s ruinous sword lowers the Defense stats of all Pokémon except itself.",
       "shortEffect": "Lowers Defense of all Pokémon except itself.",
-      "flavorText": "The power of the Pokémon's ruinous sword lowers the Defense stats of all Pokémon except itself.",
+      "flavorText": "The power of the Pokémon’s ruinous sword lowers the Defense stats of all Pokémon except itself.",
       "pokemon": [
         {
           "name": "chien-pao",
@@ -18725,7 +18725,7 @@
       "generation": "generation-ix",
       "effect": "The power of the Pokémon’s ruinous wooden tablets lowers the Attack stats of all Pokémon except itself.",
       "shortEffect": "Lowers Attack of all Pokémon except itself.",
-      "flavorText": "The power of the Pokémon's ruinous wooden tablets lowers the Attack stats of all Pokémon except itself.",
+      "flavorText": "The power of the Pokémon’s ruinous wooden tablets lowers the Attack stats of all Pokémon except itself.",
       "pokemon": [
         {
           "name": "wo-chien",
@@ -18744,7 +18744,7 @@
       "generation": "generation-ix",
       "effect": "The power of the Pokémon’s ruinous beads lowers the Sp. Def stats of all Pokémon except itself.",
       "shortEffect": "Lowers Special Defense of all Pokémon except itself.",
-      "flavorText": "The power of the Pokémon's ruinous beads lowers the Sp. Def stats of all Pokémon except itself.",
+      "flavorText": "The power of the Pokémon’s ruinous beads lowers the Sp. Def stats of all Pokémon except itself.",
       "pokemon": [
         {
           "name": "chi-yu",
@@ -18841,7 +18841,7 @@
       "generation": "generation-ix",
       "effect": "If an opponent’s stat is boosted, the Pokémon seizes the opportunity to boost the same stat for itself.",
       "shortEffect": "Copies stat boosts by the opponent.",
-      "flavorText": "If an opponent's stat is boosted, the Pokémon seizes the opportunity to boost the same stat for itself.",
+      "flavorText": "If an opponent’s stat is boosted, the Pokémon seizes the opportunity to boost the same stat for itself.",
       "pokemon": [
         {
           "name": "espathra",
@@ -18952,7 +18952,7 @@
       "generation": "generation-ix",
       "effect": "When the Pokémon enters a battle, it copies an ally’s stat changes.",
       "shortEffect": "Copies ally's stat changes on entering battle.",
-      "flavorText": "When the Pokémon enters a battle, it copies an ally's stat changes.",
+      "flavorText": "When the Pokémon enters a battle, it copies an ally’s stat changes.",
       "pokemon": [
         {
           "name": "flamigo",
@@ -18995,7 +18995,7 @@
       "generation": "generation-ix",
       "effect": "The mysterious tail covering the Pokémon’s head makes opponents unable to use priority moves against the Pokémon or its allies.",
       "shortEffect": "Prevents the opponent from using any moves that have priority, such as Quick Attack.",
-      "flavorText": "The mysterious tail covering the Pokémon's head makes opponents unable to use priority moves against the Pokémon or its allies.",
+      "flavorText": "The mysterious tail covering the Pokémon’s head makes opponents unable to use priority moves against the Pokémon or its allies.",
       "pokemon": [
         {
           "name": "farigiraf",
