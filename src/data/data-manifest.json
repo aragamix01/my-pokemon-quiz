@@ -5,16 +5,16 @@
       "upstream": {
         "repo": "PokeAPI/api-data",
         "branch": "master",
-        "sha": "c3b15c68073036838383cdf47db7832f9683fc0e"
+        "sha": "7adb0226cdb046f550744808e055de50e95402f1"
       },
-      "generated_at": "2026-11-30T12:56:21.624Z",
+      "generated_at": "2026-12-07T12:39:12.288Z",
       "script_version": "1.0.0",
       "counts": {
         "pokemon": 1025,
         "generations": 9,
         "types": 19,
         "moves": 938,
-        "abilities": 374,
+        "abilities": 375,
         "evolution_items": 49,
         "evolution_chains": 540,
         "regional_pokedexes": 33
@@ -24,9 +24,9 @@
       "upstream": {
         "repo": "PokeAPI/sprites",
         "branch": "master",
-        "sha": "97d1af6e69e0ca7b988526c1722d4e7f63ab5790"
+        "sha": "d7b009d97244ac1454f6ef44ed808ad5b9f8edab"
       },
-      "generated_at": "2026-11-30T13:01:52.322Z",
+      "generated_at": "2026-12-07T12:44:45.130Z",
       "script_version": "1.0.0",
       "strategies": [
         "all",
@@ -38,9 +38,9 @@
       "upstream": {
         "repo": "PokeAPI/api-data",
         "branch": "master",
-        "sha": "c3b15c68073036838383cdf47db7832f9683fc0e"
+        "sha": "7adb0226cdb046f550744808e055de50e95402f1"
       },
-      "generated_at": "2026-11-30T12:58:38.685Z",
+      "generated_at": "2026-12-07T12:41:32.809Z",
       "script_version": "1.0.0",
       "model": "Xenova/all-MiniLM-L6-v2",
       "dimension": 384,

@@ -3,8 +3,8 @@
     "version": "1.0",
     "source": "PokeAPI v2",
     "description": "Complete Pokemon abilities database with all details",
-    "lastUpdated": "2026-11-30",
-    "totalAbilities": 374
+    "lastUpdated": "2026-12-07",
+    "totalAbilities": 375
   },
   "abilities": {
     "stench": {
@@ -16252,9 +16252,14 @@
           "name": "palossand",
           "slot": 1,
           "isHidden": false
+        },
+        {
+          "name": "heatran-mega",
+          "slot": 1,
+          "isHidden": false
         }
       ],
-      "pokemonCount": 2,
+      "pokemonCount": 3,
       "changes": []
     },
     "merciless": {
@@ -16852,7 +16857,7 @@
       "generation": "generation-vii",
       "effect": "When an opposing Pokémon attempts to use a move that targets this Pokémon or an ally, and that move has priority, it will fail.",
       "shortEffect": "Opposing Pokémon cannot use priority attacks.",
-      "flavorText": "The Pokémon’s majesty pressures opponents and makes them unable to use priority moves against the Pokémon or its allies.",
+      "flavorText": "When the Pokémon uses Surf or Dive, it will come back with prey. When it takes damage, it will spit out the prey to attack.",
       "pokemon": [
         {
           "name": "tsareena",
@@ -18195,7 +18200,7 @@
       "generation": "generation-viii",
       "effect": "This Pokémon has the combined effects of Unnerve and Chilling Neigh.\n\nOpposing Pokémon cannot eat held Berries while this Pokémon is in battle. Affected Pokémon can still use Bug Bite or Pluck to eat a target's Berry.\n\nWhen this Pokémon knocks out a target, it utters a chilling neigh, which boosts its Attack stat.",
       "shortEffect": "Combines the effects of Unnerve and Chilling Neigh.",
-      "flavorText": "This Ability combines the effects of both Calyrex’s Unnerve Ability and Glastrier’s Chilling Neigh Ability.",
+      "flavorText": "This Ability combines the effects of both Calyrex's Unnerve Ability and Glastrier's Chilling Neigh Ability.",
       "pokemon": [
         {
           "name": "calyrex-ice",
@@ -19367,6 +19372,35 @@
       "pokemonCount": 1,
       "changes": []
     },
+    "special-order": {
+      "id": 315,
+      "name": "special-order",
+      "displayName": "Special Order",
+      "isMainSeries": true,
+      "generation": "generation-ix",
+      "effect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+      "shortEffect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+      "flavorText": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+      "pokemon": [
+        {
+          "name": "tatsugiri-curly-mega",
+          "slot": 1,
+          "isHidden": false
+        },
+        {
+          "name": "tatsugiri-droopy-mega",
+          "slot": 1,
+          "isHidden": false
+        },
+        {
+          "name": "tatsugiri-stretchy-mega",
+          "slot": 1,
+          "isHidden": false
+        }
+      ],
+      "pokemonCount": 3,
+      "changes": []
+    },
     "mountaineer": {
       "id": 10001,
       "name": "mountaineer",
@@ -20156,10 +20190,10 @@
       "generation-vi": 27,
       "generation-vii": 42,
       "generation-viii": 34,
-      "generation-ix": 47
+      "generation-ix": 48
     },
     "hiddenAbilities": 166,
-    "mainSeries": 314,
+    "mainSeries": 315,
     "mostCommon": [
       {
         "name": "sturdy",
