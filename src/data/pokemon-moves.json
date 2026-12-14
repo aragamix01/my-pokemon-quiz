@@ -3,7 +3,7 @@
     "version": "1.0",
     "source": "PokeAPI v2",
     "description": "Complete Pokemon moves database with all details",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-14",
     "totalMoves": 938
   },
   "moves": {

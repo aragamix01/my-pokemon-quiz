@@ -5,9 +5,9 @@
       "upstream": {
         "repo": "PokeAPI/api-data",
         "branch": "master",
-        "sha": "7adb0226cdb046f550744808e055de50e95402f1"
+        "sha": "b8b5ba7f990ced20bdffdb902685a9ea69df1931"
       },
-      "generated_at": "2026-12-07T12:39:12.288Z",
+      "generated_at": "2026-12-14T18:29:03.709Z",
       "script_version": "1.0.0",
       "counts": {
         "pokemon": 1025,
@@ -38,9 +38,9 @@
       "upstream": {
         "repo": "PokeAPI/api-data",
         "branch": "master",
-        "sha": "7adb0226cdb046f550744808e055de50e95402f1"
+        "sha": "b8b5ba7f990ced20bdffdb902685a9ea69df1931"
       },
-      "generated_at": "2026-12-07T12:41:32.809Z",
+      "generated_at": "2026-12-14T18:31:28.095Z",
       "script_version": "1.0.0",
       "model": "Xenova/all-MiniLM-L6-v2",
       "dimension": 384,
